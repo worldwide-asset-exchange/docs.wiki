@@ -1,4 +1,4 @@
-Thank you for your interest in contributing to our developer documentation! Your expertise and insights can make a significant impact on enhancing the developer experience for our community. We offer various ways for you to contribute, so choose the method that aligns with your skills and interests:
+We offer various ways for you to contribute, so choose the method that aligns with your skills and interests:
 
 ### Updating Existing Content
 If you notice outdated information, unclear instructions, or areas that need improvement, you can help by updating the existing content. Dive into the documentation, review sections that need attention, and submit your changes or suggestions. Your keen eye for detail will ensure that developers have accurate and up-to-date resources at their fingertips.
