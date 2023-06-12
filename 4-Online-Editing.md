@@ -1,4 +1,4 @@
-## Modifying content on single pages through "EditLinks"
+## Development & Editing
 
 1. Locate the page you want to modify within the VuePress site's file structure. It typically resides in the docs directory.
 2. Look for the "Edit this page" or "Edit on GitHub" link usually placed at the top or bottom of the page.
