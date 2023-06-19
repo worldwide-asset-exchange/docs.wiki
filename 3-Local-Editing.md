@@ -8,7 +8,7 @@ Testing changes locally allows contributors to preview their modifications befor
 2. Install Node.js if you don't have it already.
 3. Open a terminal or command prompt and navigate to the cloned repository's directory.
 4. Run the command `npm install` to install the necessary dependencies.
-5. Once the installation is complete, run npm run docs:dev to start the local development server.
+5. Once the installation is complete, run `npm run docs:dev` to start the local development server.
 6. Access the site in your web browser at http://localhost:8080.
 7. Any changes you make to the content or configuration files will be automatically reflected and updated in the local development server.
 
